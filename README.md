@@ -2,3 +2,23 @@
 This is my first repository
 <br>
   Third Year CS Student
+</br>
+<br>
+  git clone HTTPS link -> to open a repo in vs code
+</br>
+<br>
+  general workflow: add, then commit
+</br>
+<br>
+  Changes shown (when updated in vs code) (github isn't updated yet)
+  Untracked -> A new file github isn't able to recognise
+  Modified -> File is recognised by github, but few updates have been made in vs code
+  Staged -> Added but not committed
+  Unmodified -> Committed
+</br>
+<br>
+  git status -> to identify status (what changes yet to commit)
+</br>
+<br>
+  To add -> git add filename (Eg: git add hello.py)
+  After adding it shd be committed (you can check the status anytime with git status)
