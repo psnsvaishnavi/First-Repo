@@ -22,3 +22,13 @@ This is my first repository
 <br>
   To add -> git add filename (Eg: git add hello.py)
   After adding it shd be committed (you can check the status anytime with git status)
+  If multiple files to be added -> git add .
+  check git status
+</br>
+<br>
+  Commit the added changes
+  git commit -m "message"
+  (Eg: git commit -m "Added hello.py & change README.md")
+  check git status
+  changes committed but not yet shown in github (yet to be pushed)
+</br>
